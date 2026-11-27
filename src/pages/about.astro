@@ -1,0 +1,236 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About" description="Meet Izzy, the heart behind The Beauty Nest Taupo. Home-based nails, facials & massage with love.">
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="label-caps text-accent">My Story</span>
+      <h1>About <span class="rainbow-underline">Izzy</span></h1>
+      <p>The story behind The Beauty Nest — and why I fell in love with beauty.</p>
+    </div>
+  </section>
+
+  <!-- Main About -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image bounce-in">
+          <div class="about-photo-placeholder">
+            <span class="about-emoji">👩‍🎨</span>
+            <p>Your photo here</p>
+            <p class="photo-hint">Drop image into <code>public/about.jpg</code></p>
+          </div>
+        </div>
+
+        <div class="about-content bounce-in delay-1">
+          <h2>Hey there! I'm Izzy 💕</h2>
+          <p>I'm a Taupo local who has always loved helping people feel good — inside and out. What started as a passion for nail art with friends quickly turned into a full-blown obsession.</p>
+
+          <p>After years of working in salons, I decided to take the leap and open my own little space. I wanted to create somewhere warm, cosy, and personal — where you don't feel rushed and can actually relax.</p>
+
+          <p>So I set up The Beauty Nest right at my home in Taupo. Just me, my treats, and plenty of herbal tea. It's small, it's sweet, and it's exactly what I always imagined.</p>
+
+          <p>Whether you're here for a gel manicure, a glow-up facial, or to melt the stress away with massage — I'm so glad you're here. This is my nest, and you're welcome here anytime. 🌸</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <span class="label-caps text-accent">What Matters to Me</span>
+        <h2>My Values</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card bounce-in">
+          <span class="value-emoji">💖</span>
+          <h3>Care Over Everything</h3>
+          <p>I genuinely care about how you leave my space — not just how you look, but how you feel.</p>
+        </div>
+        <div class="value-card bounce-in delay-1">
+          <span class="value-emoji">🤝</span>
+          <h3>Honest Advice</h3>
+          <p>I'll always tell you what your skin or nails actually need — not what sells.</p>
+        </div>
+        <div class="value-card bounce-in delay-2">
+          <span class="value-emoji">🏡</span>
+          <h3>Cozy & Personal</h3>
+          <p>No big salon energy. Just a warm, welcoming home space where you're the only client.</p>
+        </div>
+        <div class="value-card bounce-in delay-3">
+          <span class="value-emoji">🌿</span>
+          <h3>Quality Products</h3>
+          <p>I use products I'd use on myself. Quality matters, and I won't cut corners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-cta">
+    <div class="container">
+      <div class="cta-card bounce-in">
+        <span class="cta-emoji float">🌷</span>
+        <h2>Want to Meet Me?</h2>
+        <p>Book your first session and let's see why people love coming to The Beauty Nest.</p>
+        <a href="/book" class="btn btn-accent">Book Your First Session →</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    padding: 3rem 0 2rem;
+    text-align: center;
+  }
+
+  .page-header h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0.75rem 0 1rem;
+  }
+
+  .page-header p {
+    color: var(--color-text-light);
+    margin: 0 auto;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .about-photo-placeholder {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    border-radius: var(--radius-sm);
+    padding: 5rem 2rem;
+    text-align: center;
+    border: 2px dashed rgba(255, 154, 162, 0.4);
+  }
+
+  .about-emoji {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .about-photo-placeholder p {
+    color: var(--color-text);
+    margin-bottom: 0.25rem;
+  }
+
+  .photo-hint {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+  }
+
+  .photo-hint code {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+
+  .about-content h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content p {
+    color: var(--color-text-light);
+    margin-bottom: 1rem;
+    line-height: 1.7;
+  }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .value-card {
+    background: var(--color-card-bg);
+    border-radius: var(--radius-sm);
+    padding: 2rem;
+    border: 1px solid rgba(224, 187, 228, 0.3);
+    box-shadow: 0 2px 8px rgba(157, 132, 182, 0.06);
+    transition: transform 200ms ease;
+    text-align: center;
+  }
+
+  .value-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .value-emoji {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .value-card h3 {
+    margin-bottom: 0.75rem;
+  }
+
+  .value-card p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+    max-width: none;
+  }
+
+  .section-cta {
+    padding-bottom: 4rem;
+  }
+
+  .cta-card {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-tertiary));
+    border-radius: var(--radius-sm);
+    padding: 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-emoji {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .cta-card h2 {
+    margin-bottom: 0.75rem;
+  }
+
+  .cta-card p {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+    max-width: none;
+  }
+
+  .section-alt {
+    background: rgba(255, 255, 255, 0.3);
+    border-top: 1px solid rgba(224, 187, 228, 0.1);
+    border-bottom: 1px solid rgba(224, 187, 228, 0.1);
+  }
+
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-card {
+      padding: 2rem 1.5rem;
+    }
+  }
+</style>

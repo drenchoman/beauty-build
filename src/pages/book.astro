@@ -1,0 +1,248 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Book" description="Book your nails, facial or massage at The Beauty Nest Taupo.">
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="label-caps text-accent">Ready to Relax?</span>
+      <h1>Book Your <span class="rainbow-underline">Session</span></h1>
+      <p>Choose your treatment and pick a time that works for you. I'll confirm your booking and send you a reminder.</p>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="section">
+    <div class="container">
+      <div class="book-grid">
+        <div class="book-info bounce-in">
+          <div class="info-card">
+            <span class="info-emoji">📅</span>
+            <h3>Easy Booking</h3>
+            <p>Click the button below and you'll be taken to my booking page on Cal.com. Pick your treatment, choose a time, and you're done!</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-emoji">📍</span>
+            <h3>Location</h3>
+            <p>My home studio is in Taupo. Once you book, I'll send you the full address along with any parking instructions.</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-emoji">💳</span>
+            <h3>Payment</h3>
+            <p>Payment is taken when you book via Cal.com. I accept all major cards and contactless.</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-emoji">📱</span>
+            <h3>Questions?</h3>
+            <p>DM me on Instagram <a href="https://instagram.com/thebeautynesttpo" target="_blank" rel="noopener">@thebeautynesttpo</a> and I'll get back to you as soon as I can.</p>
+          </div>
+        </div>
+
+        <div class="book-cta bounce-in delay-1">
+          <div class="cta-big">
+            <span class="cta-big-emoji float">🌸</span>
+            <h2>Let's Get You Booked!</h2>
+            <p>Select your treatment from my booking page and I'll take care of the rest.</p>
+            <a href="https://cal.com/thebeautynesttpo" target="_blank" rel="noopener" class="btn btn-accent btn-large">
+              Open Booking Page →
+            </a>
+            <p class="cta-note">Opens in a new tab · You'll be on Cal.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Services Recap -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <span class="label-caps text-accent">Not Sure What to Book?</span>
+        <h2>Quick Service Recap</h2>
+      </div>
+
+      <div class="recap-grid">
+        <div class="recap-card bounce-in">
+          <span class="recap-emoji">💅</span>
+          <h3>Nails</h3>
+          <p>Manicures, gel extensions, nail art & pedicures from $35</p>
+          <a href="/services#nails" class="recap-link">See details →</a>
+        </div>
+        <div class="recap-card bounce-in delay-1">
+          <span class="recap-emoji">🧖‍♀️</span>
+          <h3>Facials</h3>
+          <p>Custom facials for every skin type from $55</p>
+          <a href="/services#facials" class="recap-link">See details →</a>
+        </div>
+        <div class="recap-card bounce-in delay-2">
+          <span class="recap-emoji">💆‍♀️</span>
+          <h3>Massage</h3>
+          <p>Relaxation, deep tissue & upper body from $55</p>
+          <a href="/services#massage" class="recap-link">See details →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .page-header {
+    padding: 3rem 0 2rem;
+    text-align: center;
+  }
+
+  .page-header h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0.75rem 0 1rem;
+  }
+
+  .page-header p {
+    color: var(--color-text-light);
+    margin: 0 auto;
+  }
+
+  .book-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .info-card {
+    background: var(--color-card-bg);
+    border-radius: var(--radius-sm);
+    padding: 1.5rem;
+    border: 1px solid rgba(224, 187, 228, 0.3);
+    box-shadow: 0 2px 8px rgba(157, 132, 182, 0.06);
+    margin-bottom: 1rem;
+  }
+
+  .info-emoji {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .info-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .info-card p {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+  }
+
+  .info-card a {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  .info-card a:hover {
+    text-decoration: underline;
+  }
+
+  .book-cta .cta-big {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-tertiary));
+    border-radius: var(--radius-sm);
+    padding: 3rem 2rem;
+    text-align: center;
+    position: sticky;
+    top: 100px;
+  }
+
+  .cta-big-emoji {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .cta-big h2 {
+    margin-bottom: 0.75rem;
+  }
+
+  .cta-big p {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .btn-large {
+    padding: 16px 32px;
+    font-size: 1.1rem;
+  }
+
+  .cta-note {
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+    margin-top: 1rem;
+    margin-bottom: 0;
+  }
+
+  .recap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .recap-card {
+    background: var(--color-card-bg);
+    border-radius: var(--radius-sm);
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid rgba(224, 187, 228, 0.3);
+    box-shadow: 0 2px 8px rgba(157, 132, 182, 0.06);
+    transition: transform 200ms ease;
+  }
+
+  .recap-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .recap-emoji {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .recap-card h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .recap-card p {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .recap-link {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .section-alt {
+    background: rgba(255, 255, 255, 0.3);
+    border-top: 1px solid rgba(224, 187, 228, 0.1);
+    border-bottom: 1px solid rgba(224, 187, 228, 0.1);
+  }
+
+  @media (max-width: 768px) {
+    .book-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .book-cta .cta-big {
+      position: static;
+    }
+
+    .recap-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
