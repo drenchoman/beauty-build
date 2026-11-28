@@ -17,11 +17,6 @@ import Layout from '../layouts/Layout.astro';
   <section id="eyes" class="section">
     <div class="container">
       <div class="service-split">
-        <div class="service-split-visual bounce-in">
-          <div class="service-visual-card">
-            <span class="service-visual-emoji">👁️</span>
-          </div>
-        </div>
         <div class="service-split-content">
           <span class="label-caps text-accent">Eyes</span>
           <h2>Brows & lashes</h2>
@@ -68,7 +63,7 @@ import Layout from '../layouts/Layout.astro';
   <!-- Waxing Section -->
   <section id="waxing" class="section section-alt">
     <div class="container">
-      <div class="service-split service-split-reverse">
+      <div class="service-split">
         <div class="service-split-content">
           <span class="label-caps text-accent">Waxing</span>
           <h2>Smooth skin, stress-free</h2>
@@ -156,11 +151,6 @@ import Layout from '../layouts/Layout.astro';
             </div>
           </div>
         </div>
-        <div class="service-split-visual bounce-in delay-1">
-          <div class="service-visual-card">
-            <span class="service-visual-emoji">✨</span>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -169,11 +159,6 @@ import Layout from '../layouts/Layout.astro';
   <section id="pedicures" class="section">
     <div class="container">
       <div class="service-split">
-        <div class="service-split-visual bounce-in">
-          <div class="service-visual-card">
-            <span class="service-visual-emoji">🦶</span>
-          </div>
-        </div>
         <div class="service-split-content">
           <span class="label-caps text-accent">Pedicures</span>
           <h2>Feet that feel great</h2>
@@ -220,7 +205,7 @@ import Layout from '../layouts/Layout.astro';
   <!-- Massage Section -->
   <section id="massage" class="section section-alt">
     <div class="container">
-      <div class="service-split service-split-reverse">
+      <div class="service-split">
         <div class="service-split-content">
           <span class="label-caps text-accent">Massage</span>
           <h2>Swedish relaxation</h2>
@@ -242,11 +227,6 @@ import Layout from '../layouts/Layout.astro';
               <span class="price">$90</span>
               <a href="/book" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Book Now</a>
             </div>
-          </div>
-        </div>
-        <div class="service-split-visual bounce-in delay-1">
-          <div class="service-visual-card">
-            <span class="service-visual-emoji">💆‍♀️</span>
           </div>
         </div>
       </div>
@@ -317,32 +297,9 @@ import Layout from '../layouts/Layout.astro';
 
   .service-split {
     display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 3rem;
+    grid-template-columns: 1fr;
+    gap: 0;
     align-items: start;
-  }
-
-  .service-split-reverse {
-    direction: rtl;
-  }
-
-  .service-split-reverse > * {
-    direction: ltr;
-  }
-
-  .service-visual-card {
-    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
-    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
-    border-radius: var(--radius-sm);
-    padding: 4rem 2rem;
-    text-align: center;
-  }
-
-  .service-visual-emoji {
-    display: block;
-    color: #efb899;
-    font-size: 5rem;
-    display: block;
   }
 
   .service-split-content h2 {
@@ -474,11 +431,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   @media (max-width: 768px) {
-    .service-split,
-    .service-split-reverse {
-      grid-template-columns: 1fr;
-      direction: ltr;
-    }
+  .service-split {
 
     .price-cards {
       grid-template-columns: 1fr;

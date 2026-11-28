@@ -1,9 +1,11 @@
 ---
 title: "My Top 5 Nail Care Tips for Taupo Summers"
+pubDate: 2025-10-15
 description: "Keep your nails looking fab all summer long with these tips from Izzy."
-date: "2025-10-15"
+author: "Izzy"
 category: "Nail Care"
 readTime: 4
+layout: '../../layouts/BlogPost.astro'
 ---
 
 Summer in Taupo is all about good vibes, lakeside swims, and showing off those gorgeous nails! But the sun, water, and outdoor adventures can be tough on your manicure. Here are my top 5 tips to keep your nails looking fresh all season long.

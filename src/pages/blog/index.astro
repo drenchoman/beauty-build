@@ -1,15 +1,5 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-
-// Discover all blog posts from markdown files
-const matches = import.meta.glob('../../content/blog/*.md', { eager: true });
-const posts = Object.entries(matches).map(([url, mod]: [string, any]) => {
-  const slug = url.replace('../../content/blog/', '').replace('.md', '');
-  return { slug, ...mod.frontmatter };
-});
-
-// Sort by date descending
-posts.sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).getTime());
 ---
 
 <Layout title="Blog" description="Beauty tips, treatment guides & notes from The Beauty Nest Taupo.">
@@ -24,35 +14,39 @@ posts.sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).get
 
   <section class="section">
     <div class="container">
-      {posts.length > 0 ? (
-        <div class="blog-grid">
-          {posts.map((post: any, index: number) => (
-            <article class="blog-card bounce-in" style={`animation-delay: ${index * 100}ms`}>
-              <div class="blog-card-image">
-                <span class="blog-emoji">
-                  {post.category === 'Nail Care' ? '💅' : post.category === 'Skin Care' ? '🧖‍♀️' : post.category === 'Waxing' ? '✨' : '🌸'}
-                </span>
-              </div>
-              <div class="blog-card-content">
-                <span class="label-caps text-accent">{post.category || 'Beauty'}</span>
-                <h2><a href={`/blog/${post.slug}`}>{post.title}</a></h2>
-                <p>{post.description}</p>
-                <div class="blog-meta">
-                  <span>{new Date(post.date).toLocaleDateString('en-NZ', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
-                  {post.readTime && <span>· {post.readTime} min read</span>}
-                </div>
-                <a href={`/blog/${post.slug}`} class="blog-read-more">Read more →</a>
-              </div>
-            </article>
-          ))}
-        </div>
-      ) : (
-        <div class="empty-state">
-          <span class="empty-emoji">📝</span>
-          <h2>Blog coming soon!</h2>
-          <p>I'm writing some beautiful posts about beauty tips and treatments. Check back soon!</p>
-        </div>
-      )}
+      <div class="blog-grid">
+        <article class="blog-card bounce-in">
+          <div class="blog-card-image">
+            <span class="blog-emoji">💅</span>
+          </div>
+          <div class="blog-card-content">
+            <span class="label-caps text-accent">Nail Care</span>
+            <h2><a href="/blog/nail-care-tips/">My Top 5 Nail Care Tips for Taupo Summers</a></h2>
+            <p>Keep your nails looking fab all summer long with these tips from Izzy.</p>
+            <div class="blog-meta">
+              <span>October 15, 2025</span>
+              <span>· 4 min read</span>
+            </div>
+            <a href="/blog/nail-care-tips/" class="blog-read-more">Read more →</a>
+          </div>
+        </article>
+
+        <article class="blog-card bounce-in delay-1">
+          <div class="blog-card-image">
+            <span class="blog-emoji">🧖‍♀️</span>
+          </div>
+          <div class="blog-card-content">
+            <span class="label-caps text-accent">Skin Care</span>
+            <h2><a href="/blog/choose-right-facial/">How to Choose the Right Facial for Your Skin Type</a></h2>
+            <p>Not sure which facial is right for you? Here's a simple guide to help you choose.</p>
+            <div class="blog-meta">
+              <span>November 1, 2025</span>
+              <span>· 5 min read</span>
+            </div>
+            <a href="/blog/choose-right-facial/" class="blog-read-more">Read more →</a>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -62,7 +56,7 @@ posts.sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).get
   .page-header { padding: 3rem 0 2rem; text-align: center; }
   .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.75rem 0 1rem; }
   .page-header p { color: #57524e; margin: 0 auto; }
-  .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .blog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .blog-card { background: #fff8f5; border-radius: 24px; overflow: hidden; border: 1px solid rgba(239, 184, 153, 0.3); box-shadow: 0 2px 8px rgba(127, 106, 85, 0.06); transition: transform 200ms ease, box-shadow 200ms ease; display: flex; flex-direction: column; }
   .blog-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(127, 106, 85, 0.12); }
   .blog-card-image { background: linear-gradient(135deg, #57524e, #7f6a55); padding: 2.5rem; text-align: center; }
@@ -75,9 +69,6 @@ posts.sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).get
   .blog-meta { display: flex; gap: 0.25rem; font-size: 0.8rem; color: #7f6a55; margin-bottom: 0.75rem; }
   .blog-read-more { color: #c67e70; font-weight: 600; font-size: 0.9rem; transition: transform 200ms ease; }
   .blog-read-more:hover { transform: translateX(4px); }
-  .empty-state { text-align: center; padding: 3rem; }
-  .empty-emoji { font-size: 4rem; display: block; margin-bottom: 1rem; }
-  .empty-state h2 { margin-bottom: 0.5rem; }
-  .empty-state p { color: #57524e; }
+  .delay-1 { animation-delay: 100ms; }
   @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
 </style>

@@ -1,9 +1,11 @@
 ---
 title: "How to Choose the Right Facial for Your Skin Type"
+pubDate: 2025-11-01
 description: "Not sure which facial is right for you? Here's a simple guide to help you choose."
-date: "2025-11-01"
+author: "Izzy"
 category: "Skin Care"
 readTime: 5
+layout: '../../layouts/BlogPost.astro'
 ---
 
 Choosing a facial can feel overwhelming — especially when there are so many options. At The Beauty Nest, I do a few different facials, and I want to help you figure out which one is right for you.
