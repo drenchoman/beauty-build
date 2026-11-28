@@ -1,170 +1,83 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 
-const blogPosts = [
-  {
-    slug: 'choose-right-facial',
-    title: "How to Choose the Right Facial for Your Skin Type",
-    description: "Not sure which facial is right for you? Here's a simple guide to help you choose.",
-    publishedAt: '2025-02-10',
-    emoji: '🧖‍♀️',
-    category: 'Skin Care',
-    readTime: 5,
-  },
-  {
-    slug: 'nail-care-tips',
-    title: "My Top 5 Nail Care Tips for Taupo Summers",
-    description: "Keep your nails looking fab all summer long with these tips from Izzy.",
-    publishedAt: '2025-01-15',
-    emoji: '💅',
-    category: 'Nail Care',
-    readTime: 4,
-  },
-];
+// Discover all blog posts from markdown files
+const matches = import.meta.glob('../../content/blog/*.md', { eager: true });
+const posts = Object.entries(matches).map(([url, mod]: [string, any]) => {
+  const slug = url.replace('../../content/blog/', '').replace('.md', '');
+  return { slug, ...mod.frontmatter };
+});
 
-const sortedPosts = blogPosts.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+// Sort by date descending
+posts.sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).getTime());
 ---
 
 <Layout title="Blog" description="Beauty tips, treatment guides & notes from The Beauty Nest Taupo.">
 
-  <!-- Page Header -->
   <section class="page-header">
     <div class="container">
       <span class="label-caps text-accent">From My Notebook</span>
       <h1>The Beauty <span class="rainbow-underline">Blog</span></h1>
-      <p>Tips, tricks, and everything I've learned about nails, skin, and self-care.</p>
+      <p>Tips, tricks, and everything I've learned about beauty, brows, and self-care.</p>
     </div>
   </section>
 
-  <!-- Blog Grid -->
   <section class="section">
     <div class="container">
-      <div class="blog-grid">
-        {sortedPosts.map((post, index) => (
-          <article class="blog-card bounce-in" style={`animation-delay: ${index * 100}ms`}>
-            <div class="blog-card-image">
-              <span class="blog-emoji">
-                {post.emoji}
-              </span>
-            </div>
-            <div class="blog-card-content">
-              <span class="label-caps text-accent">
-                {post.category}
-              </span>
-              <h2><a href={`/blog/${post.slug}`}>{post.title}</a></h2>
-              <p>{post.description}</p>
-              <div class="blog-meta">
-                <span>{new Date(post.publishedAt).toLocaleDateString('en-NZ', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
-                <span>· {post.readTime} min read</span>
+      {posts.length > 0 ? (
+        <div class="blog-grid">
+          {posts.map((post: any, index: number) => (
+            <article class="blog-card bounce-in" style={`animation-delay: ${index * 100}ms`}>
+              <div class="blog-card-image">
+                <span class="blog-emoji">
+                  {post.category === 'Nail Care' ? '💅' : post.category === 'Skin Care' ? '🧖‍♀️' : post.category === 'Waxing' ? '✨' : '🌸'}
+                </span>
               </div>
-              <a href={`/blog/${post.slug}`} class="blog-read-more">Read more →</a>
-            </div>
-          </article>
-        ))}
-      </div>
+              <div class="blog-card-content">
+                <span class="label-caps text-accent">{post.category || 'Beauty'}</span>
+                <h2><a href={`/blog/${post.slug}`}>{post.title}</a></h2>
+                <p>{post.description}</p>
+                <div class="blog-meta">
+                  <span>{new Date(post.date).toLocaleDateString('en-NZ', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
+                  {post.readTime && <span>· {post.readTime} min read</span>}
+                </div>
+                <a href={`/blog/${post.slug}`} class="blog-read-more">Read more →</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <span class="empty-emoji">📝</span>
+          <h2>Blog coming soon!</h2>
+          <p>I'm writing some beautiful posts about beauty tips and treatments. Check back soon!</p>
+        </div>
+      )}
     </div>
   </section>
 
 </Layout>
 
 <style>
-  .page-header {
-    padding: 3rem 0 2rem;
-    text-align: center;
-  }
-
-  .page-header h1 {
-    font-size: clamp(2rem, 5vw, 3rem);
-    margin: 0.75rem 0 1rem;
-  }
-
-  .page-header p {
-    color: var(--color-text-light);
-    margin: 0 auto;
-  }
-
-  .blog-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-  }
-
-  .blog-card {
-    background: var(--color-card-bg);
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid rgba(224, 187, 228, 0.3);
-    box-shadow: 0 2px 8px rgba(157, 132, 182, 0.06);
-    transition: transform 200ms ease, box-shadow 200ms ease;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .blog-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(157, 132, 182, 0.12);
-  }
-
-  .blog-card-image {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
-    padding: 2.5rem;
-    text-align: center;
-  }
-
-  .blog-emoji {
-    font-size: 3rem;
-    display: block;
-  }
-
-  .blog-card-content {
-    padding: 1.5rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .blog-card-content h2 {
-    font-size: 1.1rem;
-    margin: 0.5rem 0 0.75rem;
-  }
-
-  .blog-card-content h2 a {
-    transition: color 200ms ease;
-  }
-
-  .blog-card-content h2 a:hover {
-    color: var(--color-accent);
-  }
-
-  .blog-card-content p {
-    color: var(--color-text-light);
-    font-size: 0.9rem;
-    margin-bottom: 1rem;
-    flex: 1;
-  }
-
-  .blog-meta {
-    display: flex;
-    gap: 0.25rem;
-    font-size: 0.8rem;
-    color: var(--color-text-light);
-    margin-bottom: 0.75rem;
-  }
-
-  .blog-read-more {
-    color: var(--color-accent);
-    font-weight: 600;
-    font-size: 0.9rem;
-    transition: transform 200ms ease;
-  }
-
-  .blog-read-more:hover {
-    transform: translateX(4px);
-  }
-
-  @media (max-width: 768px) {
-    .blog-grid {
-      grid-template-columns: 1fr;
-    }
-  }
+  .page-header { padding: 3rem 0 2rem; text-align: center; }
+  .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.75rem 0 1rem; }
+  .page-header p { color: #57524e; margin: 0 auto; }
+  .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .blog-card { background: #fff8f5; border-radius: 24px; overflow: hidden; border: 1px solid rgba(239, 184, 153, 0.3); box-shadow: 0 2px 8px rgba(127, 106, 85, 0.06); transition: transform 200ms ease, box-shadow 200ms ease; display: flex; flex-direction: column; }
+  .blog-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(127, 106, 85, 0.12); }
+  .blog-card-image { background: linear-gradient(135deg, #57524e, #7f6a55); padding: 2.5rem; text-align: center; }
+  .blog-emoji { font-size: 3rem; display: block; color: #efb899; }
+  .blog-card-content { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+  .blog-card-content h2 { font-size: 1.1rem; margin: 0.5rem 0 0.75rem; }
+  .blog-card-content h2 a { transition: color 200ms ease; }
+  .blog-card-content h2 a:hover { color: #c67e70; }
+  .blog-card-content p { color: #57524e; font-size: 0.9rem; margin-bottom: 1rem; flex: 1; }
+  .blog-meta { display: flex; gap: 0.25rem; font-size: 0.8rem; color: #7f6a55; margin-bottom: 0.75rem; }
+  .blog-read-more { color: #c67e70; font-weight: 600; font-size: 0.9rem; transition: transform 200ms ease; }
+  .blog-read-more:hover { transform: translateX(4px); }
+  .empty-state { text-align: center; padding: 3rem; }
+  .empty-emoji { font-size: 4rem; display: block; margin-bottom: 1rem; }
+  .empty-state h2 { margin-bottom: 0.5rem; }
+  .empty-state p { color: #57524e; }
+  @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
 </style>

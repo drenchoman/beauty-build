@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="About" description="Meet Izzy, the heart behind The Beauty Nest Taupo. Home-based nails, facials & massage with love.">
+<Layout title="About" description="Meet Izzy, the heart behind The Beauty Nest Taupo. Home-based beauty, brows & waxing with love.">
 
   <!-- Page Header -->
   <section class="page-header">
@@ -18,10 +18,8 @@ import Layout from '../layouts/Layout.astro';
     <div class="container">
       <div class="about-grid">
         <div class="about-image bounce-in">
-          <div class="about-photo-placeholder">
-            <span class="about-emoji">👩‍🎨</span>
-            <p>Your photo here</p>
-            <p class="photo-hint">Drop image into <code>public/about.jpg</code></p>
+          <div class="about-photo-wrapper">
+            <img src="/about.webp" alt="Izzy at The Beauty Nest Taupo" class="about-photo" />
           </div>
         </div>
 
@@ -33,7 +31,7 @@ import Layout from '../layouts/Layout.astro';
 
           <p>So I set up The Beauty Nest right at my home in Taupo. Just me, my treats, and plenty of herbal tea. It's small, it's sweet, and it's exactly what I always imagined.</p>
 
-          <p>Whether you're here for a gel manicure, a glow-up facial, or to melt the stress away with massage — I'm so glad you're here. This is my nest, and you're welcome here anytime. 🌸</p>
+          <p>Whether you're here for a brow shape, a wax, or to melt the stress away with massage — I'm so glad you're here. This is my nest, and you're welcome here anytime. 🌸</p>
         </div>
       </div>
     </div>
@@ -56,7 +54,7 @@ import Layout from '../layouts/Layout.astro';
         <div class="value-card bounce-in delay-1">
           <span class="value-emoji">🤝</span>
           <h3>Honest Advice</h3>
-          <p>I'll always tell you what your skin or nails actually need — not what sells.</p>
+          <p>I'll always tell you what you need — not what sells.</p>
         </div>
         <div class="value-card bounce-in delay-2">
           <span class="value-emoji">🏡</span>
@@ -97,7 +95,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .page-header p {
-    color: var(--color-text-light);
+    color: #57524e;
     margin: 0 auto;
   }
 
@@ -109,7 +107,8 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .about-photo-placeholder {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
     border-radius: var(--radius-sm);
     padding: 5rem 2rem;
     text-align: center;
@@ -129,7 +128,7 @@ import Layout from '../layouts/Layout.astro';
 
   .photo-hint {
     font-size: 0.85rem;
-    color: var(--color-text-light);
+    color: #efb899;
   }
 
   .photo-hint code {
@@ -144,7 +143,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .about-content p {
-    color: var(--color-text-light);
+    color: #57524e;
     margin-bottom: 1rem;
     line-height: 1.7;
   }
@@ -180,7 +179,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .value-card p {
-    color: var(--color-text-light);
+    color: #57524e;
     font-size: 0.95rem;
     max-width: none;
   }
@@ -190,7 +189,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .cta-card {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-tertiary));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
     border-radius: var(--radius-sm);
     padding: 3rem;
     text-align: center;
@@ -205,11 +204,12 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .cta-card h2 {
+    color: var(--color-white);
     margin-bottom: 0.75rem;
   }
 
   .cta-card p {
-    color: var(--color-text-light);
+    color: #efb899;
     margin-bottom: 1.5rem;
     max-width: none;
   }

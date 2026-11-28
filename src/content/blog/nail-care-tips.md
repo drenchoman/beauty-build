@@ -1,8 +1,7 @@
 ---
 title: "My Top 5 Nail Care Tips for Taupo Summers"
 description: "Keep your nails looking fab all summer long with these tips from Izzy."
-publishedAt: 2025-01-15
-emoji: "💅"
+date: "2025-10-15"
 category: "Nail Care"
 readTime: 4
 ---

@@ -2,17 +2,17 @@
 
 @layer base {
   :root {
-    --color-primary: #FFD1DC;
-    --color-secondary: #E0BBE4;
-    --color-tertiary: #C3E5F9;
-    --color-neutral: #FFFACD;
-    --color-surface: #B5EAD7;
-    --color-accent: #FF9AA2;
-    --color-lilac: #9D84B6;
+    --color-primary: #efb899;
+    --color-secondary: #c67e70;
+    --color-tertiary: #d66e6f;
+    --color-neutral: #7f6a55;
+    --color-surface: #57524e;
+    --color-accent: #c67e70;
+    --color-lilac: #d66e6f;
     --color-white: #ffffff;
-    --color-text: #5A4A6B;
-    --color-text-light: #8A7A9B;
-    --color-card-bg: #fff9fb;
+    --color-text: #57524e;
+    --color-text-light: #7f6a55;
+    --color-card-bg: #fff8f5;
 
     --radius-sm: 24px;
     --radius-md: 48px;
@@ -41,7 +41,7 @@
   body {
     font-family: var(--font-main);
     color: var(--color-text);
-    background: linear-gradient(180deg, #fff5f7 0%, #fff9fb 30%, #f5f0ff 60%, #f0f9ff 100%);
+    background: linear-gradient(180deg, #fff8f5 0%, #fff5f0 30%, #fdf0e8 60%, #fde8e0 100%);
     line-height: 1.6;
     font-size: 1rem;
     min-height: 100dvh;
@@ -116,12 +116,12 @@
   .btn-primary {
     background-color: var(--color-primary);
     color: var(--color-text);
-    box-shadow: 0 4px 12px rgba(255, 154, 162, 0.2);
+    box-shadow: 0 4px 12px rgba(198, 126, 112, 0.2);
   }
 
   .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(255, 154, 162, 0.3);
+    box-shadow: 0 6px 20px rgba(198, 126, 112, 0.3);
   }
 
   .btn-primary:active {
@@ -142,12 +142,12 @@
   .btn-accent {
     background: linear-gradient(135deg, var(--color-accent), var(--color-secondary));
     color: white;
-    box-shadow: 0 4px 16px rgba(157, 132, 182, 0.3);
+    box-shadow: 0 4px 16px rgba(198, 126, 112, 0.3);
   }
 
   .btn-accent:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 24px rgba(157, 132, 182, 0.4);
+    box-shadow: 0 6px 24px rgba(198, 126, 112, 0.4);
   }
 
   .label-caps {

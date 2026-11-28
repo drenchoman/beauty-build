@@ -1,8 +1,7 @@
 ---
 title: "How to Choose the Right Facial for Your Skin Type"
 description: "Not sure which facial is right for you? Here's a simple guide to help you choose."
-publishedAt: 2025-02-10
-emoji: "🧖‍♀️"
+date: "2025-11-01"
 category: "Skin Care"
 readTime: 5
 ---

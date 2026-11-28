@@ -2,18 +2,17 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Home" description="The Beauty Nest Taupo — Nails, facials & massage with love. Home-based beauty services by Izzy in Taupo.">
+<Layout title="Home" description="The Beauty Nest Taupo — Beauty, brows & waxing with love. Home-based beauty services by Izzy in Taupo.">
   <!-- Hero -->
   <section class="hero">
     <div class="container">
       <div class="hero-content">
-        <div class="hero-emoji float">🌸</div>
-        <h1 class="hero-title">
+  <h1 class="hero-title">
           Welcome to<br />
           <span class="gradient-text">The Beauty Nest</span>
         </h1>
         <p class="hero-subtitle">
-          Hi, I'm Izzy! 👋 I'm your local beauty girl in Taupo. I do nails, facials & massage — all from my cozy home space, just for you.
+          Hi, I'm Izzy! 👋 I'm your local beauty girl in Taupo. I do beauty, brows & waxing — all from my cozy home space, just for you.
         </p>
         <div class="hero-actions">
           <a href="/book" class="btn btn-primary bounce-in">
@@ -26,11 +25,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <div class="hero-image-wrapper bounce-in delay-2">
-        <div class="hero-image-placeholder">
-          <span class="hero-image-emoji">💅</span>
-          <p>Add your beauty space photo here</p>
-          <p class="hero-image-hint">Drop image into <code>public/hero.jpg</code></p>
-        </div>
+        <img src="/hero.webp" alt="The Beauty Nest Taupo" class="hero-photo" />
       </div>
     </div>
   </section>
@@ -46,23 +41,23 @@ import Layout from '../layouts/Layout.astro';
 
       <div class="services-grid">
         <div class="card service-card bounce-in">
-          <div class="service-icon">💅</div>
-          <h3>Nails</h3>
-          <p>Manicures, pedicures, gel extensions & nail art. Let's make your nails Instagram-worthy!</p>
-          <a href="/services#nails" class="service-link">See packages →</a>
+          <div class="service-icon">👁️</div>
+          <h3>Brows & Lashes</h3>
+          <p>Brow shapes, tints, eye trios & lash tints. Perfect, defined eyes every time.</p>
+          <a href="/services#eyes" class="service-link">See packages →</a>
         </div>
 
         <div class="card service-card bounce-in delay-1">
-          <div class="service-icon">🧖‍♀️</div>
-          <h3>Facials</h3>
-          <p>Custom facials tailored to your skin type. Glow up sessions that leave your skin feeling amazing.</p>
-          <a href="/services#facials" class="service-link">See packages →</a>
+          <div class="service-icon">✨</div>
+          <h3>Waxing</h3>
+          <p>Gentle, smooth waxing for your whole body. Half legs, full legs, Brazilian, underarm & more.</p>
+          <a href="/services#waxing" class="service-link">See packages →</a>
         </div>
 
         <div class="card service-card bounce-in delay-2">
           <div class="service-icon">💆‍♀️</div>
-          <h3>Massage</h3>
-          <p>Relaxing massage therapy to melt away stress. Think of it as a treat just for you.</p>
+          <h3>Massage & Pedicures</h3>
+          <p>Swedish relaxation massage and luxury pedicures with gel. Treat yourself to pure relaxation.</p>
           <a href="/services#massage" class="service-link">See packages →</a>
         </div>
       </div>
@@ -135,8 +130,15 @@ import Layout from '../layouts/Layout.astro';
     overflow: hidden;
   }
 
+  .hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
   .hero-content {
-    max-width: 600px;
+    max-width: none;
     position: relative;
     z-index: 1;
   }
@@ -154,7 +156,7 @@ import Layout from '../layouts/Layout.astro';
 
   .hero-subtitle {
     font-size: 1.1rem;
-    color: var(--color-text-light);
+    color: #57524e;
     margin-bottom: 2rem;
     line-height: 1.7;
   }
@@ -170,11 +172,11 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .hero-image-placeholder {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
     border-radius: var(--radius-sm);
     padding: 4rem 2rem;
     text-align: center;
-    border: 2px dashed rgba(255, 154, 162, 0.4);
+    border: 2px dashed rgba(127, 106, 85, 0.3);
   }
 
   .hero-image-emoji {
@@ -190,7 +192,7 @@ import Layout from '../layouts/Layout.astro';
 
   .hero-image-hint {
     font-size: 0.85rem;
-    color: var(--color-text-light);
+    color: #efb899;
   }
 
   .hero-image-hint code {
@@ -219,7 +221,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .service-card p {
-    color: var(--color-text-light);
+    color: var(--color-text);
     font-size: 0.95rem;
     margin-bottom: 1rem;
     max-width: none;
@@ -249,7 +251,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .why-me-content > p {
-    color: var(--color-text-light);
+    color: #57524e;
     margin-bottom: 1.5rem;
   }
 
@@ -282,7 +284,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .visual-card {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
     border-radius: var(--radius-sm);
     padding: 2rem;
     position: relative;
@@ -295,13 +297,15 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .visual-quote p {
+    color: #fff;
     font-style: italic;
     margin-bottom: 1rem;
     max-width: none;
   }
 
   .visual-author {
-    color: var(--color-text-light);
+    color: #efb899;
+    color: #efb899;
     font-size: 0.9rem;
   }
 
@@ -310,7 +314,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .cta-card {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-tertiary));
+    background: linear-gradient(135deg, var(--color-surface), var(--color-neutral));
     border-radius: var(--radius-sm);
     padding: 3rem;
     text-align: center;
@@ -325,16 +329,22 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .cta-card h2 {
+    color: var(--color-white);
     margin-bottom: 0.75rem;
   }
 
   .cta-card p {
-    color: var(--color-text-light);
+    color: #efb899;
     margin-bottom: 1.5rem;
     max-width: none;
   }
 
   @media (max-width: 768px) {
+    .hero .container {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
     .hero {
       padding: 2rem 0 3rem;
     }
