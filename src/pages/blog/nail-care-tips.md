@@ -34,4 +34,4 @@ Rather than waiting for a full repair, pop in for a quick maintenance session ev
 
 ---
 
-**Ready for a summer glow-up?** Book your nail appointment and let's make your nails the best they've ever been! 🌸
+**Ready for a summer glow-up?** Book your nail appointment and let's make your nails the best they've ever been! ✦

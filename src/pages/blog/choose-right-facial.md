@@ -59,4 +59,4 @@ Combination skin? You get the best (and the worst) of both worlds. T-zone is oil
 
 No worries! When you book a facial, I start with a quick consultation to understand your skin. Together we'll pick the treatment that's right for you.
 
-**Book a consultation facial** and let's find your perfect match. 🌸
+**Book a consultation facial** and let's find your perfect match. ✦
