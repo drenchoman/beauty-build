@@ -1,6 +1,6 @@
 ---
 title: "How to Choose the Right Facial for Your Skin Type"
-pubDate: 2025-11-01
+pubDate: 2026-11-01
 description: "Not sure which facial is right for you? Here's a simple guide to help you choose."
 author: "Izzy"
 category: "Skin Care"

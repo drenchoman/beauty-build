@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Page Not Found" description="Oops! The page you're looking for doesn't exist.">
+
+  <section class="not-found">
+    <div class="container">
+      <span class="not-found-emoji float">✦</span>
+      <h1>Oops!</h1>
+      <p>The page you're looking for has wandered off the nest.</p>
+
+      <div class="not-found-actions">
+        <a href="/" class="btn btn-primary">Go Home</a>
+        <a href="/services" class="btn btn-secondary">View Services</a>
+        <a href="/book" class="btn btn-accent">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .not-found {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 0;
+  }
+
+  .not-found-emoji {
+    font-size: 5rem;
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+
+  .not-found h1 {
+    font-size: 3rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .not-found p {
+    color: #57524e;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+
+  .not-found-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+</style>

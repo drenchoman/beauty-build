@@ -22,6 +22,14 @@ const currentYear = new Date().getFullYear();
         </ul>
       </div>
 
+      <div class="footer-legal">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+
       <div class="footer-social">
         <h4>Follow Along</h4>
         <a href="https://instagram.com/thebeautynesttpo" target="_blank" rel="noopener" class="social-link">
@@ -50,7 +58,7 @@ const currentYear = new Date().getFullYear();
 
   .footer-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 2rem;
     margin-bottom: 2rem;
     justify-content: center;
@@ -84,20 +92,23 @@ const currentYear = new Date().getFullYear();
     margin-bottom: 0.75rem;
   }
 
-  .footer-nav ul {
+  .footer-nav ul,
+  .footer-legal ul {
     list-style: none;
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
   }
 
-  .footer-nav a {
+  .footer-nav a,
+  .footer-legal a {
     color: var(--color-text);
     font-size: 0.9rem;
     transition: color 200ms ease;
   }
 
-  .footer-nav a:hover {
+  .footer-nav a:hover,
+  .footer-legal a:hover {
     color: var(--color-accent);
   }
 
@@ -118,7 +129,8 @@ const currentYear = new Date().getFullYear();
   }
 
   .footer-bottom {
-    text-align: center;
+    display: flex;
+    justify-content: center;
     padding-top: 1.5rem;
     border-top: 1px solid rgba(224, 187, 228, 0.2);
     font-size: 0.85rem;

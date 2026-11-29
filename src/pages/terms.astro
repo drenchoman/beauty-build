@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Terms & Conditions" description="Terms and conditions for booking treatments at The Beauty Nest Taupo.">
+
+  <section class="page-header">
+    <div class="container">
+      <span class="label-caps text-accent">Legal</span>
+      <h1>Terms & <span class="rainbow-underline">Conditions</span></h1>
+      <p>Last updated: November 2026</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="legal-content">
+        <p>Welcome to The Beauty Nest Taupo. By booking a treatment with us, you agree to these terms and conditions.</p>
+
+        <h2>Booking</h2>
+        <ul>
+          <li>All bookings are made through Cal.com.</li>
+          <li>A payment is required at the time of booking to secure your appointment.</li>
+          <li>You will receive a confirmation email with your booking details.</li>
+        </ul>
+
+        <h2>Cancellations & Late Arrivals</h2>
+        <ul>
+          <li>Please give at least 24 hours notice if you need to cancel or reschedule your appointment.</li>
+          <li>Cancellations made with less than 24 hours notice may forfeit your payment.</li>
+          <li>If you arrive more than 10 minutes late, your appointment may be shortened or cancelled without refund.</li>
+        </ul>
+
+        <h2>Payment</h2>
+        <ul>
+          <li>Payment is taken on the day of your appointment.</li>
+          <li>We accept all major cards and contactless payment.</li>
+        </ul>
+
+        <h2>Treatments</h2>
+        <ul>
+          <li>Treatments are performed in a home studio setting in Taupo.</li>
+          <li>Please inform us of any allergies, skin conditions, or concerns before your treatment.</li>
+          <li>We reserve the right to decline or modify any treatment if we feel it is not safe or suitable for you.</li>
+        </ul>
+
+        <h2>Liability</h2>
+        <p>While we take every precaution to ensure your safety and satisfaction, we cannot be held liable for allergic reactions or adverse effects resulting from undisclosed allergies or pre-existing conditions. Always disclose any relevant medical information before your treatment.</p>
+
+        <h2>Changes to Services & Pricing</h2>
+        <p>We reserve the right to change service offerings and pricing at any time. Your booking will be honoured at the price paid at the time of booking.</p>
+
+        <h2>Contact</h2>
+        <p>If you have any questions about these terms, please DM us on Instagram <a href="https://instagram.com/thebeautynesttpo" target="_blank" rel="noopener">@thebeautynesttpo</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .page-header { padding: 3rem 0 2rem; text-align: center; }
+  .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.75rem 0 1rem; }
+  .page-header p { color: #57524e; margin: 0 auto; }
+  .legal-content { max-width: 68ch; margin: 0 auto; }
+  .legal-content p { margin: 0 0 1.5rem; line-height: 1.8; color: #57524e; font-size: 1.05rem; }
+  .legal-content h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; font-weight: 700; color: #57524e; }
+  .legal-content ul { margin: 0 0 1.5rem; padding: 0 0 1.5rem; list-style: disc; }
+  .legal-content li { margin: 0 0 0.5rem; line-height: 1.7; color: #57524e; font-size: 1.05rem; }
+  .legal-content a { color: var(--color-accent); font-weight: 600; }
+  @media (max-width: 768px) {
+    .page-header { padding: 2rem 0 1.5rem; }
+  }
+</style>
