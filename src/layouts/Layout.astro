@@ -27,6 +27,28 @@ const ogUrl = 'https://beauty-build.vercel.app';
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title + ' — The Beauty Nest Taupo'} />
     <meta name="twitter:description" content={description || 'The Beauty Nest Taupo — Beauty, brows, waxing & massage with love from a cozy home studio in Taupo.'} />
+
+    <!-- JSON-LD Structured Data for AI/Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "The Beauty Nest Taupo",
+      "description": "Home-based beauty services in Taupo — brows, lashes, waxing, pedicures & massage.",
+      "url": "https://thebeautynest.co.nz",
+      "telephone": "+64",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Taupo",
+        "addressRegion": "Waikato",
+        "addressCountry": "NZ"
+      },
+      "priceRange": "$$",
+      "openingHours": "Mo,Wd 16:00-19:00",
+      "sameAs": ["https://instagram.com/thebeautynesttpo"],
+      "areaServed": "Taupo, New Zealand"
+    }
+    </script>
   </head>
   <body>
     <Header />
