@@ -1,5 +1,5 @@
 ---
-title: "My Top 5 Nail Care Tips for Taupo Summers"
+title: "Top 5 Nail Care Tips for Taupo Summers"
 pubDate: 2026-10-15
 description: "Keep your nails looking fab all summer long with these tips from Izzy."
 author: "Izzy"
